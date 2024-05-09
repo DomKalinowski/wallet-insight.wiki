@@ -6,6 +6,9 @@
 ## Introduction
 This CLI tool combines and analyses bank statements from multiple sources into a single, sortable table. Developed not to deal with MS Excel, it's a personal project aimed at understanding financial patterns over the past five years to aid in future budgeting and financial planning.
 
+
+<img align="right" width="550" alt="image" src="https://github.com/DomKalinowski/wallet-insight/assets/46345195/2babfa2d-e494-4d95-a7e9-fe0bd3dab231">
+
 ## Features
 - **Combine Multiple Statements:** Merge CSV files from various banks, each potentially having different column layouts.
 - **Date Sorting:** Automatically sorts entries by date to streamline analysis.
